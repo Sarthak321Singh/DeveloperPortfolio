@@ -1,0 +1,58 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+
+1. USER INFORMATION
+Username: Mastergoku
+Hostname: LAPTOP-F7017D03
+
+2. OPERATING SYSTEM
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+
+3. KERNEL INFORMATION
+6.18.58.1-microsoft-standard-WSL2
+
+4. SYSTEM UPTIME
+up 13 minutes
+
+5. CPU INFORMATION
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+Core(s) per socket:                      6
+NUMA node0 CPU(s):                       0-11
+
+6. MEMORY INFORMATION
+               total        used        free      shared  buff/cache   available
+Mem:           5.4Gi       574Mi       4.6Gi       4.4Mi       352Mi       4.8Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+7. DISK INFORMATION
+Filesystem      Size  Used Avail Use% Mounted on
+none            2.8G     0  2.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            2.8G  4.0K  2.8G   1% /mnt/wsl
+drivers         226G  140G   87G  62% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            2.8G   36K  2.8G   1% /mnt/wslg
+none            2.8G     0  2.8G   0% /usr/lib/wsl/lib
+rootfs          2.7G  3.4M  2.7G   1% /init
+none            2.8G  828K  2.8G   1% /run
+none            2.8G     0  2.8G   0% /run/lock
+none            2.8G     0  2.8G   0% /run/shm
+none            2.8G  100K  2.8G   1% /mnt/wslg/versions.txt
+none            2.8G  100K  2.8G   1% /mnt/wslg/doc
+C:\             226G  140G   87G  62% /mnt/c
+D:\             250G   62G  189G  25% /mnt/d
+tmpfs           2.8G     0  2.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse         75M   75M     0 100% /snap/core22/3129
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           554M   12K  554M   1% /run/user/1000
+
+==================================
+   SYSTEM REPORT COMPLETED
+==================================
