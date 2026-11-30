@@ -1,43 +1,35 @@
 
 #!/bin/bash
 
-# System Information Script
-# DeveloperPortfolio Project
+# Author: Sarthak Singh
+# Roll Number: 2061730467
+# System Information Report
 
-echo "=================================="
-echo "       SYSTEM INFORMATION"
-echo "=================================="
+echo "======================================"
+echo "       SYSTEM INFORMATION REPORT"
+echo "======================================"
 
-echo ""
-echo "1. USER INFORMATION"
-echo "Username: $USER"
-echo "Hostname: $(hostname)"
-
-echo ""
-echo "2. OPERATING SYSTEM"
-cat /etc/os-release | grep PRETTY_NAME
+echo "Name: Sarthak Singh"
+echo "Roll Number: 2061730467"
+echo "Date: $(date)"
 
 echo ""
-echo "3. KERNEL INFORMATION"
-uname -r
+echo "CPU INFORMATION"
+lscpu | grep -E 'Model name|Core\(s\) per socket|Socket\(s\)'
 
 echo ""
-echo "4. SYSTEM UPTIME"
-uptime -p
+echo "MEMORY INFORMATION"
+free -h | awk '/^Mem:/ {
+    print "Total Memory: " $2
+    print "Used Memory: " $3
+}'
 
 echo ""
-echo "5. CPU INFORMATION"
-lscpu | grep -E 'Model name|CPU\(s\)|Core\(s\) per socket'
+echo "TOP 3 PROCESSES BY CPU USAGE"
+ps -eo pid,comm,%cpu --sort=-%cpu | head -4
 
 echo ""
-echo "6. MEMORY INFORMATION"
-free -h
+echo "======================================"
+echo "Report generated successfully."
+echo "======================================"
 
-echo ""
-echo "7. DISK INFORMATION"
-df -h
-
-echo ""
-echo "=================================="
-echo "   SYSTEM REPORT COMPLETED"
-echo "=================================="
